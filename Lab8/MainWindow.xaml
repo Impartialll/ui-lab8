@@ -1,0 +1,18 @@
+﻿<Window x:Class="Lab8.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Тригонометричні функції" Height="450" Width="600" 
+        ResizeMode="NoResize" WindowStartupLocation="CenterScreen">
+    <Grid>
+        <ListView x:Name="listView1" Margin="10">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="Кут (Радіани)" DisplayMemberBinding="{Binding AngleRad}" Width="130"/>
+                    <GridViewColumn Header="Синус (Sin)" DisplayMemberBinding="{Binding Sin}" Width="130"/>
+                    <GridViewColumn Header="Косинус (Cos)" DisplayMemberBinding="{Binding Cos}" Width="130"/>
+                    <GridViewColumn Header="Тангенс (Tan)" DisplayMemberBinding="{Binding Tan}" Width="130"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+    </Grid>
+</Window>
